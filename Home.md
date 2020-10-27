@@ -1,1 +1,20 @@
-Welcome to the Pawprints-Wiki wiki!
+Welcome to the Pawprints wiki!
+=====
+
+!-IMAGE-!
+
+**Pawprints is a mod that adds all sorts of exotic and interesting animals to your Minecraft world!**
+
+From the spiny Tenrec, to the curious Pika, and the most dazzling Nudibranchs, Pawprints is dedicated to bringing you a unique experience with a myriad of unique and fascinating real-life creatures that you can raise.
+
+This wiki details each and every plant, block, and animal to be found in the mod, with information on what they look like, where to find them, what they drop, and much more.
+
+**Pawprints current version: [Beta 0.1.2](https://www.curseforge.com/minecraft/mc-mods/pawprints/files)**
+
+
+***
+
+
+**Join the Discord for information and sneak-peeks on future updates, as well as animal votes!**
+
+https://discord.gg/SRguXff
