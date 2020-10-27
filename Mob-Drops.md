@@ -5,6 +5,6 @@ Below is a list of all of the mob drop items currently in the mod. It does not i
 
 ***
 
-* Bilby Tail, rarely obtained (0-1) by killing a [Greater Bilby](https://github.com/P-Plum/Pawprints/wiki/Greater-Bilby). Currently has no use.
-* Dead Termite ![](https://i.imgur.com/xq4frCs.png) Guaranteed to be obtained (1) by killing a [Termite](https://github.com/P-Plum/Pawprints/wiki/Termite). Used to breed Greater Bilbies.
-* Paca Thigh, commonly obtained (0-1) by killing a [Lowland Paca](https://github.com/P-Plum/Pawprints/wiki/Lowland-Paca). Used as a food source.
+* Bilby Tail, rarely obtained (0-1) by killing a [Greater Bilby](https://github.com/P-Plum/Pawprints-Wiki/wiki/Greater-Bilby). Currently has no use.
+* Dead Termite ![](https://i.imgur.com/xq4frCs.png) Guaranteed to be obtained (1) by killing a [Termite](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite). Used to breed Greater Bilbies.
+* Paca Thigh, commonly obtained (0-1) by killing a [Lowland Paca](https://github.com/P-Plum/Pawprints-Wiki/wiki/Lowland-Paca). Used as a food source.
