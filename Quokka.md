@@ -1,0 +1,21 @@
+!-IMAGE-!
+
+The Quokka is the only member of the genus Setonix, and is a small species of wallaby. Quokkas are almost entirely restricted to Western Australia, and are browsing herbivores who favour various grasses and leaves. They are commonly referred to as 'the happiest animal in the world', because of their resting smiles. Wild Quokkas are passive creatures, and spawn rarely.
+
+
+***
+
+
+### Spawning and Biomes
+
+The Quokka spawns in swamps, plains, and savannas. They have a 10% spawn rate and spawn in groups of 3-5.
+
+
+### Drops
+
+The Quokka does not drop any loot. It has 10 hit points.
+
+
+### Breeding
+
+As of release 1.0, the Quokka is currently unable to have babies.
