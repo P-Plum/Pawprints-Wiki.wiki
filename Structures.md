@@ -7,4 +7,4 @@ Below is a list of all of the structures currently in the mod. It does not inclu
 
 ### Structures
 
-* [Termite Mound](https://github.com/P-Plum/Pawprints/wiki/Termite-Mound)
+* [Termite Mound](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite-Mound)
