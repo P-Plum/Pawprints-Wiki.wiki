@@ -18,4 +18,4 @@ Greater Bilbies rarely drop a single Bilby Tail, which currently serve no purpos
 
 ### Breeding
 
-As of release 1.0, the Greater Bilby is currently able to have babies. The Greater Bilby can be bred using Dead Termites, obtained from killing [Termites](https://github.com/P-Plum/Pawprints/wiki/Termite).
+As of release 1.0, the Greater Bilby is currently able to have babies. The Greater Bilby can be bred using Dead Termites, obtained from killing [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite).
