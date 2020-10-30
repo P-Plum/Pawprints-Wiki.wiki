@@ -8,7 +8,7 @@ The Pink Fairy Armadillo is the smallest species of armadillo. They are endemic 
 
 ### Spawning and Biomes
 
-The Pink Fairy Armadillo spawns in deserts, badlands, and savannas. They have a 15% spawn rate and spawn solitarily.
+The Pink Fairy Armadillo spawns in deserts. They have a 15% spawn rate and spawn solitarily.
 
 
 ### Drops
