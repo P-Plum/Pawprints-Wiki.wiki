@@ -8,7 +8,7 @@ The Quokka is the only member of the genus Setonix, and is a small species of wa
 
 ### Spawning and Biomes
 
-The Quokka spawns in swamps, plains, and savannas. They have a 10% spawn rate and spawn in groups of 3-5.
+The Quokka spawns in swamps, plains, and savannas. They have a 10% spawn rate and spawn in groups of 3-4.
 
 
 ### Drops
