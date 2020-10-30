@@ -8,7 +8,7 @@ The White-bellied Go-away-bird is a turaco that lives in hot east African acacia
 
 ### Spawning and Biomes
 
-The White-bellied Go-away-bird spawns in savannas. They have a 15% spawn rate and spawn in groups of 3-5.
+The White-bellied Go-away-bird spawns in savannas. They have a 15% spawn rate and spawn in groups of 2-3.
 
 
 ### Drops
