@@ -20,7 +20,7 @@ Burmese ferret-badger | _Melogale personata_
 
 ### Spawning and Biomes
 
-The Ferret-badger spawns in forests and jungles. They have a 25% spawn rate and spawn in groups of 1-2.
+The Ferret-badger spawns in forests and jungles. They have a 25% spawn rate and spawn in groups of 2.
 
 
 ### Drops
