@@ -19,3 +19,4 @@ Below is a list of all of the animals currently in the mod. It does not include 
 * [White-bellied Go-away-bird](https://github.com/P-Plum/Pawprints-Wiki/wiki/White-bellied-Go-away-bird)
 * [Ferret-badgers](https://github.com/P-Plum/Pawprints-Wiki/wiki/Ferret-badger)
 * [Lowland Paca](https://github.com/P-Plum/Pawprints-Wiki/wiki/Lowland-Paca)
+* [Pikas](https://github.com/P-Plum/Pawprints-Wiki/wiki/Pika)
