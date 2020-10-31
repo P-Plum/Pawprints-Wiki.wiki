@@ -7,7 +7,7 @@ Pikas are small, mountain-dwelling mammals closely related to rabbits. Pikas car
 
 ### Variants
 
-![](https://i.imgur.com/RrRAaBD.png)
+![](https://i.imgur.com/T6OBILC.png)
 
 Pikas have 2 different variants. These include (from top to bottom):
 
