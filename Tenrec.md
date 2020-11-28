@@ -7,7 +7,7 @@ Tenrecs are fossorial mustelids that consist of species of the genus Melogale. T
 
 ### Variants
 
-![](https://cdn.discordapp.com/attachments/715541866019291176/779266061341949962/tenrecs.png)
+![](https://i.imgur.com/dx8IDMq.png)
 
 Tenrecs have 4 different variants. These include (from left to right):
 
