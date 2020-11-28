@@ -13,9 +13,9 @@ The White-bellied Go-away-bird spawns in savannas. They have a 15% spawn rate an
 
 ### Drops
 
-White-bellied Go-away-birds drop feathers. They have 10 hit points.
+The White-bellied Go-away-bird drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) and feathers (0-1). They have 10 hit points.
 
 
 ### Breeding
 
-As of release 1.0, the White-bellied Go-away-bird is currently unable to have babies.
+As of release 1.0, the White-bellied Go-away-bird is currently able to have babies. The White-bellied Go-away-bird can be bred using [Acacia Buds](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops), obtained from deteriorating Acacia tree leaves.
