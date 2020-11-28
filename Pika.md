@@ -23,9 +23,9 @@ The Pika spawns in extreme hills. The American Pika has a 25% spawn rate, wherea
 
 ### Drops
 
-The Pika does not drop any loot. It has 5 hit points.
+The Pika drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 5 hit points.
 
 
 ### Breeding
 
-As of release 1.0, the Pika is currently unable to have babies.
+As of release 1.0, the Pika is currently able to have babies. The Pika can be bred using certain flowers, such as alliums, orchids, tulips, dandelions, poppies, azure bluets, and daisies.
