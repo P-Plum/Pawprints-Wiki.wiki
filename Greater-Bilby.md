@@ -13,7 +13,7 @@ The Greater Bilby spawns in deserts and savannas. They have a 2% spawn rate and 
 
 ### Drops
 
-Greater Bilbies rarely drop a single Bilby Tail, which currently serve no purpose. They have 10 hit points.
+Greater Bilbies rarely drop a single [Bilby Tail](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) and can also drop [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). They have 10 hit points.
 
 
 ### Breeding
