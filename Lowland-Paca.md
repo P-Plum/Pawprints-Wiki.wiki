@@ -13,9 +13,9 @@ The Lowland Paca spawns in swamps, forests, and jungles. They have a 10% spawn r
 
 ### Drops
 
-Lowland Pacas commonly drop a single Paca Thigh, which are used as a food source. They have 12 hit points.
+The Lowland Paca drops [Paca Thighs](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). They have 12 hit points.
 
 
 ### Breeding
 
-As of release 1.0, the Lowland Paca is currently unable to have babies.
+As of release 1.0, the Lowland Paca is currently able to have babies. The Lowland Paca can be bred using leaves.
