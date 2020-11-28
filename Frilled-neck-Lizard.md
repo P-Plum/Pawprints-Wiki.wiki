@@ -1,0 +1,21 @@
+!-IMAGE-!
+
+The Frilled-neck Lizard is a large species of lizard endemic to northern Australia and southern New Guinea. They are primarily arboreal and consume small insects and invertibrates. They are named after the frill around their neck, which extends when they are attempting to impress a mate or feel threatened. Wild Frilled-neck Lizards are neutral creatures, and spawn rarely.
+
+
+***
+
+
+### Spawning and Biomes
+
+The Frilled-neck Lizard spawns in savannas and deserts. They have a 6% spawn rate and spawn in groups of 1-2.
+
+
+### Drops
+
+Frilled-neck Lizards drop 1-2 [Small Wild Meat]. They have 6 hit points.
+
+
+### Breeding
+
+As of release 1.0, the Frilled-neck Lizard is currently unable to have babies.
