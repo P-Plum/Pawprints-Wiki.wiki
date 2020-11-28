@@ -13,9 +13,9 @@ The Frilled-neck Lizard spawns in savannas and deserts. They have a 6% spawn rat
 
 ### Drops
 
-Frilled-neck Lizards drop 1-2 [Small Wild Meat]. They have 6 hit points.
+The Frilled-neck Lizard drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). They have 6 hit points.
 
 
 ### Breeding
 
-As of release 1.0, the Frilled-neck Lizard is currently unable to have babies.
+As of release 1.0, the Frilled-neck Lizard is currently able to have babies. The Frilled-neck Lizard can be bred using Dead Termites, obtained from killing [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite).
