@@ -13,9 +13,9 @@ The Quokka spawns in swamps, plains, and savannas. They have a 10% spawn rate an
 
 ### Drops
 
-The Quokka does not drop any loot. It has 10 hit points.
+The Quokka drops [Large Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 10 hit points.
 
 
 ### Breeding
 
-As of release 1.0, the Quokka is currently unable to have babies.
+As of release 1.0, the Quokka is currently able to have babies. The Quokka can be bred using leaves.
