@@ -13,7 +13,7 @@ The Pink Fairy Armadillo spawns in deserts. They have a 15% spawn rate and spawn
 
 ### Drops
 
-Pink Fairy Armadillos drop [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 6 hit points.
+The Pink Fairy Armadillo drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 6 hit points.
 
 
 ### Breeding
