@@ -30,4 +30,4 @@ The Ferret-badger does not drop any loot. It has 10 hit points.
 
 ### Breeding
 
-As of release 1.0, the Ferret-badger is currently unable to have babies.
+As of release 1.0, the Ferret-badger is currently able to have babies. The Ferret-badger can be bred using vanilla eggs.
