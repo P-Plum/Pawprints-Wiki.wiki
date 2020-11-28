@@ -29,9 +29,9 @@ The Tenrec spawns in savannas and jungles. They have a 15% spawn rate and spawn 
 
 ### Drops
 
-The Tenrec does not drop any loot. It has 5 hit points.
+The Tenrec drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 5 hit points.
 
 
 ### Breeding
 
-As of release 1.0, the Tenrec is currently unable to have babies.
+As of release 1.0, the Tenrec is currently able to have babies. The Tenrec can be bred using Dead Caterpillars, obtained from killing certain [Caterpillars](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies).
