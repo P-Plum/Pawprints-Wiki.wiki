@@ -25,7 +25,7 @@ The Ferret-badger spawns in forests and jungles. They have a 25% spawn rate and 
 
 ### Drops
 
-The Ferret-badger does not drop any loot. It has 10 hit points.
+The Pink Fairy Armadillo drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 10 hit points.
 
 
 ### Breeding
