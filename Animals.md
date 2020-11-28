@@ -24,5 +24,6 @@ Below is a list of all of the animals currently in the mod. It does not include 
 * [- Unrevealed animal -](https://github.com/P-Plum/Pawprints-Wiki/wiki/Nice-try-buddy)
 * [Hermit Crab](https://github.com/P-Plum/Pawprints-Wiki/wiki/Hermit-crab)
 
+
 * [Termite](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite)
 * [Caterpillars and Butterflies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies)
