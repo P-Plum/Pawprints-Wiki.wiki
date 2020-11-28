@@ -1,6 +1,8 @@
 !-IMAGE-!
 
-Tenrecs are fossorial mustelids that consist of species of the genus Melogale. They are able to climb and burrow - creating shelters in the ground they rest in during the day, as they are most active at dusk. They hunt for earthworms, insects, and amphibians, as well as small rodents and occasionally fruit. Wild Ferret-badgers are passive creatures, and spawn uncommonly.
+Tenrecs are a family of mammals within the Tenrecidae family, which are mostly nocturnal and have very poor eyesight. They are mostly solitary and the males are highly territorial. They are opportunistic feeders - eating insects, larvae, spiders, and eggs. Wild Tenrecs are passive creatures, and spawn uncommonly.
+
+Tenrecs are a family of omnivorous mammals within the Tenrecidae family, which are mostly nocturnal and have very poor eyesight. They are endemic to Madagascar, and despite their physical similarities to hedgehogs, they are more closely related to moles and shrews.
 
 
 ***
