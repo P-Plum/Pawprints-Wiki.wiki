@@ -9,14 +9,9 @@ Butterflies and moths are insects under the order Lepidoptera. They are capable 
 
 ![](https://cdn.discordapp.com/attachments/715541866019291176/791984696833343488/all_transparent.png)
 
-Caterpillars, moths, and butterflies have 26 different variants. These include (from left to right):
-
-
 <details> 
-  <summary>Q1: What is the best Language in the World? </summary>
-   A1: JavaScript 
-</details>
-Agrias butterfly | _Agrias claudina sardanapalus_
+  <summary>Caterpillars, moths, and butterflies have 26 different variants. These include (from left to right):</summary>
+   Agrias butterfly | _Agrias claudina sardanapalus_
 
 Atlas moth | _Attacus atlas_
 
@@ -32,41 +27,42 @@ Madagascan sunset moth | _Chrysiridia rhipheus_
 
 Dainty swallowtail | _Papilio anactus_
 
- | __
+Death's head hawk moth | _Acherontia atropos_
 
- | __
+Common bluebottle | _Graphium sarpedon_
 
- | __
+Five-spotted hawk moth / Tomato hornworm  | _Manduca quinquemaculata_
 
- | __
+Glasswing butterfly | _Greta oto_
 
- | __
+Regal moth / Hickory horned devil | _Citheronia regalis_
 
- | __
+Dead leaf / Indian oakleaf butterfly | _Kallima inachus_
 
- | __
+Luna moth | _Actias luna_
 
- | __
+Rajah Brooke's birdwing | _Trogonoptera brookiana_
 
- | __
+Hummingbird hawk moth | _Macroglossum stellatarum_
 
- | __
+Monarch butterfly | _Danaus plexippus_
 
- | __
+Blue morpho butterfly | _Morpho menelaus_
 
- | __
+Queen Alexandra's birdwing | _Ornithoptera alexandrae_
 
- | __
+Pale tussock moth | _Calliteara pudibunda_
 
- | __
+Large tree nymph / Paper kite butterfly | _Idea leuconoe_
 
- | __
+Common peacock / Chinese peacock butterfly | _Papilio bianor_
  
- | __
+Old world swallowtail | _Papilio machaon_
 
- | __
+Rosy maple moth | _Dryocampa rubicunda_
 
- | __
+Fir tussock moth | _Orgyia detrita_ 
+</details>
 
 
 ### Spawning and Biomes
