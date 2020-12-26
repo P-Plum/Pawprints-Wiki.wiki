@@ -11,6 +11,7 @@ Butterflies and moths are insects under the order Lepidoptera. They are capable 
 
 <details> 
   <summary>Caterpillars, moths, and butterflies have 26 different variants. These include (from left to right):</summary>
+
    Agrias butterfly | _Agrias claudina sardanapalus_
 
 Atlas moth | _Attacus atlas_
