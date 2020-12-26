@@ -27,4 +27,4 @@ Below is a list of all of the animals currently in the mod. It does not include 
 ### Release 1.0 Secondary Animals
 
 * [Termite](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite)
-* [Caterpillars and Butterflies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies)
+* [Caterpillars, Butterflies, and Moths](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies)
