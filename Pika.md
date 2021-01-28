@@ -1,6 +1,8 @@
 !-IMAGE-!
 
-Pikas are small, mountain-dwelling mammals closely related to rabbits. Pikas carry around soft plant material such as hay and twigs in their mouths, which they eat in winter. Otherwise, Pikas feast on grasses, wildflowers, and stems. The Ili Pika is sometimes referred to as the 'magic bunny', due to their elusivity - with there being approximately 1000 left in the wild. Wild Pikas are passive creatures, and spawn uncommonly.
+Pikas are small, mountain-dwelling mammals closely related to rabbits. Pikas carry around soft plant material such as hay and twigs in their mouths, which they eat in winter. Otherwise, Pikas feast on grasses, wildflowers, and stems. The Ili Pika is sometimes referred to as the 'magic bunny', due to their elusivity - with there being approximately 1000 left in the wild. Wild Pikas are passive creatures, and spawn uncommonly. Pikas are diurnal, and become active during daytime.
+
+
 
 
 ***
