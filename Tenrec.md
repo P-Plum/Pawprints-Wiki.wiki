@@ -1,8 +1,6 @@
 !-IMAGE-!
 
-Tenrecs are a family of mammals within the Tenrecidae family, which are mostly nocturnal and have very poor eyesight. They are mostly solitary and the males are highly territorial. They are opportunistic feeders - eating insects, larvae, spiders, and eggs. Wild Tenrecs are passive creatures, and spawn uncommonly.
-
-Tenrecs are a family of omnivorous mammals within the Tenrecidae family, which are mostly nocturnal and have very poor eyesight. They are endemic to Madagascar, and despite their physical similarities to hedgehogs, they are more closely related to moles and shrews.
+Tenrecs are a family of mammals within the Tenrecidae family, which are mostly nocturnal and have very poor eyesight. They are mostly solitary and the males are highly territorial. They are opportunistic feeders - eating insects, larvae, spiders, and eggs. Wild Tenrecs are passive creatures, and spawn uncommonly. Tenrecs are nocturnal, and become active during nighttime.
 
 
 ***
