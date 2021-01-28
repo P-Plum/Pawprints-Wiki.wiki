@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-The Lowland Paca is a large, nocturnal rodent that lives in the tropical and sub-tropical rainforests of South America. They are excellent climbers and can also dig complex burrows. Their diet consists of fruit, leaves, roots, stems, and seeds. Wild Lowland Pacas are passive creatures, and spawn rarely.
+The Lowland Paca is a large, nocturnal rodent that lives in the tropical and sub-tropical rainforests of South America. They are excellent climbers and can also dig complex burrows. Their diet consists of fruit, leaves, roots, stems, and seeds. Wild Lowland Pacas are passive creatures, and spawn rarely. Lowland Pacas are nocturnal, and become active during nighttime.
 
 
 ***
