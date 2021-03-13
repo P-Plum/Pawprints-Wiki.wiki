@@ -28,4 +28,5 @@ Below is a list of all of the natural drop items currently in the mod. It does n
 
 ### Flower Drops
 
-* Nectar, obtained rarely from punching flowers. Used to breed [Butterflies and Moths](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies-and-Moths).
+* Nectar, obtained from combining sugar with any kind of vanilla flower in the crafting grid.
+![](https://i.imgur.com/PaNvN9O.png)
