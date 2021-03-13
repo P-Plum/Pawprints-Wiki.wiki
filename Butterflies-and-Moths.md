@@ -73,9 +73,11 @@ Butterflies and moths spawn in all biomes except snowy biomes, desert biomes, an
 
 ### Drops
 
-All butterflies and moths always drop their corresponding [Dead Butterfly/Moth](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). Caterpillars always drop a single [Dead Caterpillar](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops), which are used to breed [Tenrecs](https://github.com/P-Plum/Pawprints-Wiki/wiki/Tenrec). All butterflies, moths, and caterpillars have 2 hit points.
+All butterflies and moths have a 1/4 chance to drop a [Caterpillar](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops), which are used to breed [Tenrecs](https://github.com/P-Plum/Pawprints-Wiki/wiki/Tenrec) and [Ferret-badgers](https://github.com/P-Plum/Pawprints-Wiki/wiki/Ferret-badger). All butterflies, moths, and caterpillars have 2 hit points.
 
 
 ### Breeding
 
-As of release 1.0, all species of butterfly and moth are currently able to have babies. Butterflies and moths that are of the same species can breed to result in a single caterpillar. Butterflies and moths can be bred using [Nectar](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops), obtained from punching vanilla flowers.
+As of release 1.0, all species of butterfly and moth are currently able to have babies. Butterflies and moths that are of the same species can breed to result in a single caterpillar. Butterflies and moths can be bred using [Nectar](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops), obtained from crafting any vanilla flower with sugar.
+
+![](https://i.imgur.com/PaNvN9O.png)
