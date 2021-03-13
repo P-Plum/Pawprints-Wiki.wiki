@@ -30,4 +30,4 @@ The Ferret-badger drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wi
 
 ### Breeding
 
-As of release 1.0, the Ferret-badger is currently able to have babies. The Ferret-badger can be bred using [Caterpillars], obtained from killing certain [Moths and Butterflies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies).
+As of release 1.0, the Ferret-badger is currently able to have babies. The Ferret-badger can be bred using [Caterpillars](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops), obtained from killing certain [Moths and Butterflies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies).
