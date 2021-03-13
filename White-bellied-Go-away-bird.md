@@ -18,4 +18,4 @@ The White-bellied Go-away-bird drops [Small Wild Meat](https://github.com/P-Plum
 
 ### Breeding
 
-As of release 1.0, the White-bellied Go-away-bird is currently able to have babies. The White-bellied Go-away-bird can be bred using [Acacia Buds](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops), obtained from deteriorating Acacia tree leaves.
+As of release 1.0, the White-bellied Go-away-bird is currently able to have babies. The White-bellied Go-away-bird can be bred using [Acacia Buds](https://github.com/P-Plum/Pawprints-Wiki/wiki/Natural-Drops), obtained from deteriorating Acacia tree leaves.
