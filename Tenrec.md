@@ -32,4 +32,4 @@ The Tenrec drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki
 
 ### Breeding
 
-As of release 1.0, the Tenrec is currently able to have babies. The Tenrec can be bred using Dead Caterpillars, obtained from killing certain [Caterpillars](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies).
+As of release 1.0, the Tenrec is currently able to have babies. The Tenrec can be bred using [Caterpillars], obtained from killing certain [Moths and Butterflies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies).
