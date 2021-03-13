@@ -17,16 +17,3 @@ Below is a list of all of the mob drop items currently in the mod. It does not i
 * Dead Termite ![](https://i.imgur.com/xq4frCs.png) Guaranteed to be obtained (1) by killing a [Termite](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite). Used to breed [Greater Bilbies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Greater-Bilby), [Pink Fairy Armadillos](https://github.com/P-Plum/Pawprints-Wiki/wiki/Pink-Fairy-Armadillo) and [Frilled-neck Lizards](https://github.com/P-Plum/Pawprints-Wiki/wiki/Frilled-neck-Lizard).
 * Caterpillar ![](https://i.imgur.com/JeqUsRF.gif) uncommonly obtained (0-1) by killing [Butterflies/Moths](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies-and-Moths). Used to breed [Tenrecs](https://github.com/P-Plum/Pawprints-Wiki/wiki/Tenrec) and [Ferret-Badgers](https://github.com/P-Plum/Pawprints-Wiki/wiki/Ferret-badger).
 * Dead Butterfly/Moth, Guaranteed to be obtained (1) by killing certain [Butterflies/Moths](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies-and-Moths). Used as a decorative item.
-
-***
-
-Below is a list of all of the natural drop items currently in the mod. It does not include items that haven't been released.
-
-### Tree Drops
-
-* Acacia Buds ![](https://i.imgur.com/VKre9rJ.png) obtained rarely from deteriorating Acacia tree leaves. Used to breed [White-bellied Go-away-birds](https://github.com/P-Plum/Pawprints-Wiki/wiki/White-bellied-Go-away-bird).
-
-### Flower Drops
-
-* Nectar, obtained from combining sugar with any kind of vanilla flower in the crafting grid.
-![](https://i.imgur.com/PaNvN9O.png)
