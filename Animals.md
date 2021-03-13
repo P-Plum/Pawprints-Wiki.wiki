@@ -21,7 +21,7 @@ Below is a list of all of the animals currently in the mod. It does not include 
 * [Pikas](https://github.com/P-Plum/Pawprints-Wiki/wiki/Pika)
 * [Frilled-neck Lizard](https://github.com/P-Plum/Pawprints-Wiki/wiki/Frilled-neck-Lizard)
 * [Tenrecs](https://github.com/P-Plum/Pawprints-Wiki/wiki/Tenrec)
-* [- Unrevealed animal -](https://github.com/P-Plum/Pawprints-Wiki/wiki/Nice-try-buddy)
+* [Mongooses](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mongooses)
 * [Hermit Crab](https://github.com/P-Plum/Pawprints-Wiki/wiki/Hermit-crab)
 
 ### Release 1.0 Secondary Animals
