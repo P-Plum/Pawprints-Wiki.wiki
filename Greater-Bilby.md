@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-The Greater Bilby is a small, endangered species of bandicoot. They are native to Australian deserts and grasslands, and are opportunistic feeders - their diets consisting of mostly insects, fungi, fruit, and small animals. Wild Bilbies are passive creatures, and spawn extremely rarely.
+The Greater Bilby is a small, endangered species of bandicoot. They are native to Australian deserts and grasslands, and are opportunistic feeders - their diets consisting of mostly insects, fungi, fruit, and small animals.
 
 
 ***
