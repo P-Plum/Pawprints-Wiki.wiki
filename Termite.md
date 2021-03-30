@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-Termites are among the most successful groups of insects on Earth, creating huge above-ground nests, called mounds, that house colonies of Termites. Termites mostly feed on dead plant material and cellulose, generally in the form of wood, leaf litter, soil, or animal dung. Wild Termites are passive creatures, and spawn rarely.
+Termites are among the most successful groups of insects on Earth, creating huge above-ground nests, called mounds, that house colonies of Termites. Termites mostly feed on dead plant material and cellulose, generally in the form of wood, leaf litter, soil, or animal dung.
 
 
 ***
@@ -18,7 +18,7 @@ Termites always drop a single [Dead Termite](https://github.com/P-Plum/Pawprints
 
 ### Behaviour
 
-All Termites have no sleeping AI, and thus are always active.
+All Termites have no sleeping AI, and thus are always active. They are passive.
 
 
 ### Breeding
