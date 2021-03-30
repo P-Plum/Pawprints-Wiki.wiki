@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-Ferret-badgers are fossorial mustelids that consist of species of the genus Melogale. They are able to climb and burrow - creating shelters in the ground they rest in during the day, as they are most active at dusk. They hunt for earthworms, insects, and amphibians, as well as small rodents and occasionally fruit. Wild Ferret-badgers are passive creatures, and spawn uncommonly. Ferret-badgers are nocturnal, and become active during nighttime.
+Ferret-badgers are fossorial mustelids that consist of species of the genus Melogale. They are able to climb and burrow - creating shelters in the ground they rest in during the day, as they are most active at dusk. They hunt for earthworms, insects, and amphibians, as well as small rodents and occasionally fruit.
 
 
 ***
@@ -26,6 +26,11 @@ The Ferret-badger spawns in forests and jungles. They have a 25% spawn rate and 
 ### Drops
 
 The Ferret-badger drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 10 hit points.
+
+
+### Behaviour
+
+Ferret-badgers are nocturnal, and become active during nighttime. They are passive.
 
 
 ### Breeding
