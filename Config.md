@@ -13,6 +13,9 @@ Config files can also be accessed through the mod settings ingame. These are onl
 
 ![](https://i.imgur.com/XQuaZwn.gif)
 
+
+***
+
 ### General Config
 
 The General Config file currently only contains two options to edit, both related to the mechanics of [Acacia Buds](https://github.com/P-Plum/Pawprints-Wiki/wiki/Natural-Drops).
