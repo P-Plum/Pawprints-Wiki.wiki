@@ -18,7 +18,7 @@ The Quokka drops [Large Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki
 
 ### Behaviour
 
-Quokkas are nocturnal, and become active during nighttime.
+Quokkas are nocturnal, and become active during nighttime. They are passive.
 
 
 ### Breeding
