@@ -75,6 +75,9 @@ Butterflies and moths spawn in all biomes except snowy biomes, desert biomes, an
 
 All butterflies and moths have a 1/4 chance to drop a [Caterpillar](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops), which are used to breed [Tenrecs](https://github.com/P-Plum/Pawprints-Wiki/wiki/Tenrec) and [Ferret-badgers](https://github.com/P-Plum/Pawprints-Wiki/wiki/Ferret-badger). All butterflies, moths, and caterpillars have 2 hit points.
 
+### Behaviour
+
+All butterflies and moths have no sleeping AI, and thus are always active.
 
 ### Breeding
 
