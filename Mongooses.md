@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-Mongooses are a family of mammals within the Herpestidae family, which are commonly realised for their specialised abilities in attacking venomous snakes. Most species - with few exceptions - are solitary, with males and females coming together to mate once a year. Wild Mongooses are largely nondiscriminatory predators, consuming small animals such as rodents, birds, reptiles, frogs, insects, and worms. Wild Mongooses are neutral creatures, and spawn uncommonly. Mongooses are diurnal, and become active during daytime.
+Mongooses are a family of mammals within the Herpestidae family, which are commonly realised for their specialised abilities in attacking venomous snakes. Most species - with few exceptions - are solitary, with males and females coming together to mate once a year. Wild Mongooses are largely nondiscriminatory predators, consuming small animals such as rodents, birds, reptiles, frogs, insects, and worms.
 
 
 ***
