@@ -8,9 +8,9 @@ Termite Mounds are rare, naturally-spawning structures.
 
 ### Spawning and Biomes
 
-Termite Mounds spawn in Savanna biomes. They have a 1.5% spawn rate.
+Termite Mounds spawn in Savanna biomes. They have a 5% spawn rate.
 
 
 ### Purpose
 
-Termite mounds contain 5-9 [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite). Termite Mounds were introduced to provide the player a way to obtain Dead Termites to breed [Greater Bilbies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Greater-Bilby).
+Termite mounds contain 5 [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite). Termite Mounds were introduced to provide the player a way to obtain Dead Termites to breed [Greater Bilbies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Greater-Bilby), [Pink Fairy Armadillos](https://github.com/P-Plum/Pawprints-Wiki/wiki/Pink-Fairy-Armadillo) and [Frilled-neck Lizards](https://github.com/P-Plum/Pawprints-Wiki/wiki/Frilled-neck-Lizard).
