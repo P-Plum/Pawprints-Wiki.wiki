@@ -8,7 +8,7 @@ The Frilled-neck Lizard is a large species of lizard endemic to northern Austral
 
 ### Spawning and Biomes
 
-The Frilled-neck Lizard spawns in savannas and deserts. They have a 6% spawn rate and spawn in groups of 1-2.
+The Frilled-neck Lizard spawns in savannas and deserts. They have a 10% spawn rate and spawn in groups of 1-2.
 
 
 ### Drops
