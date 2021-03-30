@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-Tenrecs are a family of mammals within the Tenrecidae family, which are mostly nocturnal and have very poor eyesight. They are mostly solitary and the males are highly territorial. They are opportunistic feeders - eating insects, larvae, spiders, and eggs. Wild Tenrecs are passive creatures, and spawn uncommonly. Tenrecs are nocturnal, and become active during nighttime.
+Tenrecs are a family of mammals within the Tenrecidae family, which are mostly nocturnal and have very poor eyesight. They are mostly solitary and the males are highly territorial. They are opportunistic feeders - eating insects, larvae, spiders, and eggs.
 
 
 ***
@@ -28,6 +28,11 @@ The Tenrec spawns in savannas and jungles. They have a 15% spawn rate and spawn 
 ### Drops
 
 The Tenrec drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 5 hit points.
+
+
+### Behaviour
+
+Tenrecs are nocturnal, and become active during nighttime. When an entity crosses a Tenrec's hitbox, it will poke the offending entity, causing repetitive, minimal damage until it moves away. They are passive.
 
 
 ### Breeding
