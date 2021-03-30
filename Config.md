@@ -9,6 +9,8 @@ To edit the Pawprints config files, you must locate your .minecraft directory. I
 
 Config files can also be accessed through the mod settings ingame. These are only able to be edited through the Minecraft starting screen, in which you must go to **Mods -> Pawprints -> Config -> Desired config entry**.
 
+![](https://i.imgur.com/XQuaZwn.gif)
+
 ### General Config
 
 The General Config file currently only contains two options to edit, both related to the mechanics of [Acacia Buds](https://github.com/P-Plum/Pawprints-Wiki/wiki/Natural-Drops).
