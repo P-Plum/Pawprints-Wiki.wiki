@@ -8,7 +8,7 @@
 * [Natural Drops](https://github.com/P-Plum/Pawprints-Wiki/wiki/Natural-Drops)
 * [Paintings](https://github.com/P-Plum/Pawprints-Wiki/wiki/Paintings)
 
-**Plants**
+**[Plants](https://github.com/P-Plum/Pawprints-Wiki/wiki/Plants)**
 
 **[Structures](https://github.com/P-Plum/Pawprints-Wiki/wiki/Structures)**
 
