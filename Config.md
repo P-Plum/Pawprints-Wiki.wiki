@@ -1,5 +1,7 @@
 There are three configuration files associated with Pawprints. Each can be edited to effect different aspects of the mod to customise the player experience. The following will detail how to edit these config files and what each thing does so you can tweak the mod to your liking!
 
+**Warning! This page is very image heavy! be sure to run it on a device that can handle large images and gifs!**
+
 
 ***
 
