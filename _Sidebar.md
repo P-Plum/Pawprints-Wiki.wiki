@@ -11,3 +11,5 @@
 **Plants**
 
 **[Structures](https://github.com/P-Plum/Pawprints-Wiki/wiki/Structures)**
+
+**[Configuration](https://github.com/P-Plum/Pawprints-Wiki/wiki/Config)**
