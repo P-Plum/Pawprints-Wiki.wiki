@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-The Pink Fairy Armadillo is the smallest species of armadillo. They are endemic to Argentina, and are fossorial insectivores - their diets consisting of mainly ants and larvae, though they also eat worms, snails, and various insects. Wild Pink Fairy Armadillos are passive creatures, and spawn uncommonly.
+The Pink Fairy Armadillo is the smallest species of armadillo. They are endemic to Argentina, and are fossorial insectivores - their diets consisting of mainly ants and larvae, though they also eat worms, snails, and various insects.
 
 
 ***
@@ -18,7 +18,7 @@ The Pink Fairy Armadillo drops [Small Wild Meat](https://github.com/P-Plum/Pawpr
 
 ### Behaviour
 
-Pink Fairy Armadillos are nocturnal, and become active during nighttime.
+Pink Fairy Armadillos are nocturnal, and become active during nighttime. They are passive.
 
 
 ### Breeding
