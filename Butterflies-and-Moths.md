@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-Butterflies and moths are insects under the order Lepidoptera. They are capable of flight, and most species thrive off of the nectar from flowers - whereas their larval forms, caterpillars, eat various species of plants. Butterflies are renowned for their brilliant displays on their wings, varying greatly in colour and patterning between each species, whereas moths are typically viewed as pests. Wild butterflies and moths are passive creatures, and spawn uncommonly.
+Butterflies and moths are insects under the order Lepidoptera. They are capable of flight, and most species thrive off of the nectar from flowers - whereas their larval forms, caterpillars, eat various species of plants. Butterflies are renowned for their brilliant displays on their wings, varying greatly in colour and patterning between each species, whereas moths are typically viewed as pests.
 
 
 ***
@@ -77,7 +77,7 @@ All butterflies and moths have a 1/4 chance to drop a [Caterpillar](https://gith
 
 ### Behaviour
 
-All butterflies and moths have no sleeping AI, and thus are always active.
+All butterflies and moths have no sleeping AI, and thus are always active. They are passive.
 
 
 ### Breeding
