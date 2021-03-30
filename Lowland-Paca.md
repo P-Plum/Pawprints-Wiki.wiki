@@ -8,7 +8,7 @@ The Lowland Paca is a large, nocturnal rodent that lives in the tropical and sub
 
 ### Spawning and Biomes
 
-The Lowland Paca spawns in swamps, forests, and jungles. They have a 10% spawn rate and spawn in groups of 1-2.
+The Lowland Paca spawns in swamps, forests, and jungles. They have a 15% spawn rate and spawn in groups of 1-2.
 
 
 ### Drops
