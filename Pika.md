@@ -20,7 +20,7 @@ Ili Pika | _Ochotona iliensis_
 
 ### Spawning and Biomes
 
-The Pika spawns in extreme hills. The American Pika has a 25% spawn rate, whereas the Ili Pika has a 2.5% spawn rate. Both variants spawn solitarily.
+The Pika spawns in extreme hills. The American Pika has a 20% spawn rate, whereas the Ili Pika has a 2.5% spawn rate. Both variants spawn solitarily.
 
 
 ### Drops
