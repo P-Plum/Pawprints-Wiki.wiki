@@ -79,6 +79,7 @@ All butterflies and moths have a 1/4 chance to drop a [Caterpillar](https://gith
 
 All butterflies and moths have no sleeping AI, and thus are always active.
 
+
 ### Breeding
 
 As of release 1.0, all species of butterfly and moth are currently able to have babies. Butterflies and moths that are of the same species can breed to result in a single caterpillar. Butterflies and moths can be bred using [Nectar](https://github.com/P-Plum/Pawprints-Wiki/wiki/Natural-Drops), obtained from crafting any vanilla flower with sugar.
