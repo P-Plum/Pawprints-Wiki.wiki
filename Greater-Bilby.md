@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-The Greater Bilby is a small, endangered species of bandicoot. They are native to Australian deserts and grasslands, and are opportunistic feeders - their diets consisting of mostly insects, fungi, fruit, and small animals. Wild Bilbies are passive creatures, and spawn extremely rarely. Greater Bilbies are nocturnal, and become active during nighttime.
+The Greater Bilby is a small, endangered species of bandicoot. They are native to Australian deserts and grasslands, and are opportunistic feeders - their diets consisting of mostly insects, fungi, fruit, and small animals. Wild Bilbies are passive creatures, and spawn extremely rarely.
 
 
 ***
@@ -15,6 +15,9 @@ The Greater Bilby spawns in deserts and savannas. They have a 5% spawn rate and 
 
 Greater Bilbies rarely drop a single [Bilby Tail](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) and can also drop [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). They have 10 hit points.
 
+### Behaviour
+
+Greater Bilbies are nocturnal, and become active during nighttime. They can kill [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite) that are in their range of vision.
 
 ### Breeding
 
