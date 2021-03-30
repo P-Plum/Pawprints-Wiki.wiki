@@ -34,6 +34,11 @@ The Mongoose spawns in savannas, deserts, and jungles. They have a 20% spawn rat
 The Mongoose drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 8 hit points.
 
 
+### Behaviour
+
+Mongooses are diurnal, and become active during daytime. They can kill [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite) that are in their range of vision. They are neutral, and if harmed, attack back.
+
+
 ### Breeding
 
 As of release 1.0, the Mongoose is currently able to have babies. The Mongoose can be bred using Raw Chicken.
