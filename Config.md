@@ -26,4 +26,4 @@ The General Config file currently only contains two options to edit, both relate
 
 The Spawn Config file affects the natural spawns of all of the [Animals](https://github.com/P-Plum/Pawprints-Wiki/wiki/Animals) in the mod.
 
-![](https://i.imgur.com/aaruU2y.png)
+![](https://i.imgur.com/TjxAl73.png)
