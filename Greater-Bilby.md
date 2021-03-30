@@ -8,7 +8,7 @@ The Greater Bilby is a small, endangered species of bandicoot. They are native t
 
 ### Spawning and Biomes
 
-The Greater Bilby spawns in deserts and savannas. They have a 5% spawn rate and spawn in groups of 1-3.
+The Greater Bilby spawns in deserts and savannas. They have a 5% spawn rate and spawn in groups of 1-2.
 
 
 ### Drops
