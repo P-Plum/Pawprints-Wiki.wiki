@@ -18,7 +18,7 @@ Greater Bilbies rarely drop a single [Bilby Tail](https://github.com/P-Plum/Pawp
 
 ### Behaviour
 
-Greater Bilbies are nocturnal, and become active during nighttime. They can kill [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite) that are in their range of vision.
+Greater Bilbies are nocturnal, and become active during nighttime. They can kill [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite) that are in their range of vision. They are passive.
 
 
 ### Breeding
