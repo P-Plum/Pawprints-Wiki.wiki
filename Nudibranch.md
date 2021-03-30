@@ -43,6 +43,11 @@ Nudibranchs spawn in oceans. They have a 30% spawn rate and each variant spawns 
 Nudibranchs do not drop any loot. They have 2 hit points.
 
 
+### Behaviour
+
+All Nudibranchs have no sleeping AI, and thus are always active.
+
+
 ### Breeding
 
 Nudibranchs are unable to have babies. They are not planned to be able to breed.
