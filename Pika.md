@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-Pikas are small, mountain-dwelling mammals closely related to rabbits. Pikas carry around soft plant material such as hay and twigs in their mouths, which they eat in winter. Otherwise, Pikas feast on grasses, wildflowers, and stems. The Ili Pika is sometimes referred to as the 'magic bunny', due to their elusivity - with there being approximately 1000 left in the wild. Wild Pikas are passive creatures, and spawn uncommonly. Pikas are diurnal, and become active during daytime.
+Pikas are small, mountain-dwelling mammals closely related to rabbits. Pikas carry around soft plant material such as hay and twigs in their mouths, which they eat in winter. Otherwise, Pikas feast on grasses, wildflowers, and stems. The Ili Pika is sometimes referred to as the 'magic bunny', due to their elusivity - with there being approximately 1000 left in the wild.
 
 
 
@@ -26,6 +26,11 @@ The Pika spawns in extreme hills. The American Pika has a 20% spawn rate, wherea
 ### Drops
 
 The Pika drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 5 hit points.
+
+
+### Behaviour
+
+Pikas are diurnal, and become active during daytime. They are passive.
 
 
 ### Breeding
