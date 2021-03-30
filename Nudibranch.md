@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-Nudibranchs, colloquially referred to as sea slugs, are soft-bodied, marine gastropod molluscs. Different species of Nudibranchs can be found all around the globe. They are renowned for their vibrant coloration that often mimics the sponges and corals they feast upon. Wild Nudibranchs are passive creatures, and spawn commonly.
+Nudibranchs, colloquially referred to as sea slugs, are soft-bodied, marine gastropod molluscs. Different species of Nudibranchs can be found all around the globe. They are renowned for their vibrant coloration that often mimics the sponges and corals they feast upon.
 
 
 ***
@@ -45,7 +45,7 @@ Nudibranchs do not drop any loot. They have 2 hit points.
 
 ### Behaviour
 
-All Nudibranchs have no sleeping AI, and thus are always active.
+All Nudibranchs have no sleeping AI, and thus are always active. They are passive.
 
 
 ### Breeding
