@@ -19,6 +19,7 @@ Greater Bilbies rarely drop a single [Bilby Tail](https://github.com/P-Plum/Pawp
 
 Greater Bilbies are nocturnal, and become active during nighttime. They can kill [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite) that are in their range of vision.
 
+
 ### Breeding
 
 As of release 1.0, the Greater Bilby is currently able to have babies. The Greater Bilby can be bred using Dead Termites, obtained from killing [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite).
