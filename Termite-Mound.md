@@ -8,7 +8,7 @@ Termite Mounds are rare, naturally-spawning structures.
 
 ### Spawning and Biomes
 
-Termite Mounds spawn in Savanna biomes. They have a 5% spawn rate.
+Termite Mounds spawn rarely in Savanna biomes. They have a 10% spawn rate.
 
 
 ### Purpose
