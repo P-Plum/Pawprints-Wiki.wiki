@@ -8,4 +8,4 @@ In version 2.0, you can craft plush versions of these animals:
 * [Pink Fairy Armadillo](https://github.com/P-Plum/Pawprints-Wiki/wiki/Pink-Fairy-Armadillo)
 * [Quokka](https://github.com/P-Plum/Pawprints-Wiki/wiki/Quokka)
 * [Frilled-neck Lizard](https://github.com/P-Plum/Pawprints-Wiki/wiki/Frilled-neck-Lizard)
-* [Mongooses](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mongooses)
+* [Mongoose](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mongooses)
