@@ -35,7 +35,7 @@ Kune's Chromodoris | _Goniobranchus kuniei_
 
 ### Spawning and Biomes
 
-Nudibranchs spawn in oceans. They have a 30% spawn rate and each variant spawns in groups of 1-2.
+Nudibranchs spawn in oceans. They have a 15% spawn rate and each variant spawns solitarily.
 
 
 ### Drops
