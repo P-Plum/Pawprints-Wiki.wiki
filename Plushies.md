@@ -9,3 +9,5 @@ In version 2.0, you can craft plush versions of these animals:
 * [Quokka](https://github.com/P-Plum/Pawprints-Wiki/wiki/Quokka)
 * [Frilled-neck Lizard](https://github.com/P-Plum/Pawprints-Wiki/wiki/Frilled-neck-Lizard)
 * [Mongoose](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mongooses)
+
+To find out how to craft each Plushie, please view the [Crafted Items](https://github.com/P-Plum/Pawprints-Wiki/wiki/Crafted-Items) page.
