@@ -15,6 +15,8 @@ Below is a list of all of the crafted items currently in the mod. It does not in
 
 ![](https://i.imgur.com/2aqm8ZA.png)
 
+***
+
 ### Plushies
 
 Decorative [Plushies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Plushies) styled after specific animals from Pawprints can be crafted with wool, a Sewing Needle, and occassionally an item specific to the animal.
