@@ -21,20 +21,22 @@ Below is a list of all of the crafted items currently in the mod. It does not in
 
 Decorative [Plushies](https://github.com/P-Plum/Pawprints-Wiki/wiki/Plushies) styled after specific animals from Pawprints can be crafted with wool, a Sewing Needle, and occassionally an item specific to the animal.
 
-* Greater Bilby plushie, obtained from combining 3 light grey wool, 1 regular wool and 1 [Bilby Tail](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) in the crafting grid:
+* Greater Bilby plushie, obtained from combining a Sewing Needle, 3 light grey wool, 1 regular wool and 1 [Bilby Tail](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) in the crafting grid:
 
 ![](https://i.imgur.com/FHBUxR5.png)
 
-* Pink Fairy Armadillo plushie, obtained from combining 1 pink wool, 2 regular wool and 1 [Armadillo Plate](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) in the crafting grid:
+* Pink Fairy Armadillo plushie, obtained from combining a Sewing Needle, 1 pink wool, 2 regular wool and 1 [Armadillo Plate](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) in the crafting grid:
 
 ![](https://i.imgur.com/D8L8lEq.png)
 
-* Quokka Plushie:
+* Quokka plushie, obtained from combining a Sewing Needle, 3 brown wool, and 2 grey wool in the crafting grid:
 
+![](https://i.imgur.com/CYr8My8.png)
 
+* Frilled-neck Lizard plushie, obtained from combining a Sewing Needle, 2 brown wool, 1 yellow wool, 1 orange wool and 1 grey wool in the crafting grid:
 
-* Frilled-neck Lizard Plushie:
+![](https://i.imgur.com/NwVn1Ch.png)
 
+* Mongoose plushie, obtained from combining a Sewing Needle, 2 brown wool, 1 grey wool and 1 red wool in the crafting grid:
 
-
-* Mongoose Plushie:
+![](https://i.imgur.com/nAnL6Zl.png)
