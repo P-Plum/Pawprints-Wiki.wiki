@@ -13,7 +13,7 @@ The Quokka spawns in swamps, plains, and savannas. They have a 15% spawn rate an
 
 ### Drops
 
-The Quokka drops [Large Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 10 hit points.
+The Quokka drops [Large Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) and [Fur](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 10 hit points.
 
 
 ### Behaviour
