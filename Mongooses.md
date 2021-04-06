@@ -41,4 +41,4 @@ Mongooses are diurnal, and become active during daytime. They can kill [Termites
 
 ### Breeding
 
-As of release 1.0, the Mongoose is currently able to have babies. The Mongoose can be bred using Raw or Cooked Crab.
+As of release 1.0, the Mongoose is currently able to have babies. The Mongoose can be bred using Raw or Cooked and [Crab Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops).
