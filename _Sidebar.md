@@ -6,7 +6,7 @@
 **Items**
 * [Mob Drops](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops)
 * [Natural Drops](https://github.com/P-Plum/Pawprints-Wiki/wiki/Natural-Drops)
-* [Crafting](https://github.com/P-Plum/Pawprints-Wiki/wiki/Crafted-Items)
+* [Crafted Items](https://github.com/P-Plum/Pawprints-Wiki/wiki/Crafted-Items)
 * [Paintings](https://github.com/P-Plum/Pawprints-Wiki/wiki/Paintings)
 
 **Blocks**
