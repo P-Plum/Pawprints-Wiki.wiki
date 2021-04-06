@@ -31,7 +31,7 @@ The Mongoose spawns in savannas, deserts, and jungles. They have a 20% spawn rat
 
 ### Drops
 
-The Mongoose drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 8 hit points.
+The Mongoose drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) and [Fur](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). It has 8 hit points.
 
 
 ### Behaviour
