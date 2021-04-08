@@ -1,6 +1,6 @@
 !-IMAGE-!
 
-The White-bellied Go-away-bird is a turaco that lives in hot east African acacia steppes, savannas, and woodlands. They feed on fruits, flowers, and nectar, as well as the seeds and buds of acacias. However, due to this, the White-bellied Go-away-bird is considered a pest in some regions, as they can raid orchards and plantations. Wild White-bellied Go-away-birds are passive creatures, and spawn uncommonly.
+The White-bellied Go-away-bird is a turaco that lives in hot east African acacia steppes, savannas, and woodlands. They feed on fruits, flowers, and nectar, as well as the seeds and buds of acacias. However, due to this, the White-bellied Go-away-bird is considered a pest in some regions, as they can raid orchards and plantations.
 
 
 ***
@@ -18,7 +18,7 @@ The White-bellied Go-away-bird drops [Small Wild Meat](https://github.com/P-Plum
 
 ### Behaviour
 
-All White-bellied Go-away-birds have no sleeping AI, and thus are always active. They are able to fly in the air unlike ground-dwelling animals.
+All White-bellied Go-away-birds have no sleeping AI, and thus are always active. They are able to fly in the air unlike ground-dwelling animals. They are passive.
 
 
 ### Breeding
