@@ -1,4 +1,4 @@
-!-IMAGE-!
+![](https://i.imgur.com/lRYlkPF.png)
 
 The Quokka is the only member of the genus Setonix, and is a small species of wallaby. Quokkas are almost entirely restricted to Western Australia, and are browsing herbivores who favour various grasses and leaves. They are commonly referred to as 'the happiest animal in the world', because of their resting smiles.
 
