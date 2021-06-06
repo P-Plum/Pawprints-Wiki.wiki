@@ -1,4 +1,4 @@
-!-IMAGE-!
+![](https://i.imgur.com/DkGLkCY.png)
 
 Nudibranchs, colloquially referred to as sea slugs, are soft-bodied, marine gastropod molluscs. Different species of Nudibranchs can be found all around the globe. They are renowned for their vibrant coloration that often mimics the sponges and corals they feast upon.
 
