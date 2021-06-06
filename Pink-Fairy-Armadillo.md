@@ -1,4 +1,4 @@
-!-IMAGE-!
+![](https://i.imgur.com/cX1tusM.png)
 
 The Pink Fairy Armadillo is the smallest species of armadillo. They are endemic to Argentina, and are fossorial insectivores - their diets consisting of mainly ants and larvae, though they also eat worms, snails, and various insects.
 
