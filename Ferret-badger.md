@@ -1,4 +1,4 @@
-![](https://i.imgur.com/erwrllv.png)
+![](https://i.imgur.com/2WHMMnQ.png)
 
 Ferret-badgers are fossorial mustelids that consist of species of the genus Melogale. They are able to climb and burrow - creating shelters in the ground they rest in during the day, as they are most active at dusk. They hunt for earthworms, insects, and amphibians, as well as small rodents and occasionally fruit.
 
