@@ -9,6 +9,7 @@ Below is a list of all of the mob drop items currently in the mod. It does not i
 
 * Small Wild Meat ![](https://i.imgur.com/HpMvOKL.png) obtained (0-2) by killing small animals. Can be cooked to obtain Cooked Small Wild Meat ![](https://i.imgur.com/RyMvwEg.png). Used as a food source.
 * Large Wild Meat ![](https://i.imgur.com/7LTG0OX.png) obtained (0-2) by killing large animals. Can be cooked to obtain Cooked Large Wild Meat ![](https://i.imgur.com/2e8S1YO.png). Used as a food source.
+* Raw Bird obtained (0-1) by killing birds. Can be cooked to obtain Cooked Bird. Used as a food source.
 * Fur ![](https://i.imgur.com/ZexZSFJ.png) uncommonly obtained (0-1) by killing animals with fur. Can be crafted into leather by putting 2 together in the crafting table.
 
 ### Special Drops
