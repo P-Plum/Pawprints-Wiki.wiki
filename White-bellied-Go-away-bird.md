@@ -13,7 +13,7 @@ The White-bellied Go-away-bird spawns in savannas. They have a 15% spawn rate an
 
 ### Drops
 
-The White-bellied Go-away-bird drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) and feathers (0-1). They have 10 hit points.
+The White-bellied Go-away-bird drops [Raw Bird](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops) and feathers (0-1). They have 10 hit points.
 
 
 ### Behaviour
