@@ -1,4 +1,4 @@
-!-IMAGE-!
+![](https://i.imgur.com/YKKq0VP.png)
 
 Plushies are small decorative items that take after the appearance of the animals in the mod. Each plush is crafted with wool, a [sewing needle](https://github.com/P-Plum/Pawprints-Wiki/wiki/Crafted-Items), and occassionally a special [mob drop](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops).
 
