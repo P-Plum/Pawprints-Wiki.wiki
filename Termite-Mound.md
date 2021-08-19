@@ -1,4 +1,4 @@
-!-IMAGE-!
+![](https://i.imgur.com/gM9BCb3.png)
 
 Termite Mounds are rare, naturally-spawning structures.
 
