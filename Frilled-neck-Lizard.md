@@ -1,4 +1,4 @@
-!-IMAGE-!
+![](https://i.imgur.com/dimH4ns.png)
 
 The Frilled-neck Lizard is a large species of lizard endemic to northern Australia and southern New Guinea. They are primarily arboreal and consume small insects and invertibrates. They are named after the frill around their neck, which extends when they are attempting to impress a mate or feel threatened.
 
