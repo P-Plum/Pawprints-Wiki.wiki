@@ -1,4 +1,4 @@
-!-IMAGE-!
+![](https://i.imgur.com/5AjrRqt.png)
 
 Termites are among the most successful groups of insects on Earth, creating huge above-ground nests, called mounds, that house colonies of Termites. Termites mostly feed on dead plant material and cellulose, generally in the form of wood, leaf litter, soil, or animal dung.
 
