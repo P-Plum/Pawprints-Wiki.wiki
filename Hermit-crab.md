@@ -21,19 +21,19 @@ Red Sea Hermit Crab  | _Coenobita scaevola_
 
 ### Spawning and Biomes
 
-Nudibranchs spawn in oceans. They have a 10% spawn rate and each variant spawns solitarily.
+Hermit Crabs spawn on beaches. They have a 10% spawn rate and spawn in groups of 1-3.
 
 
 ### Drops
 
-Nudibranchs do not drop any loot. They have 2 hit points.
+Hermit Crabs drop [Crab Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). They have 4 hit points.
 
 
 ### Behaviour
 
-All Nudibranchs have no sleeping AI, and thus are always active. They are passive.
+All Hermit Crabs have no sleeping AI, and thus are always active. They are passive.
 
 
 ### Breeding
 
-Nudibranchs are unable to have babies. They are not planned to be able to breed.
+Hermit Crabs are unable to have babies. They are not planned to be able to breed.
