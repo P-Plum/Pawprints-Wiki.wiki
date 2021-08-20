@@ -12,11 +12,11 @@ Hermit crabs are crustaceans of the superfamily Paguroidea that have evolved to 
 
 Hermit Crabs have 3 different variants, with two different shell types. These include (from left to right):
 
-Strawberry Hermit Crab | __Coenobita perlatus__
+Strawberry Hermit Crab | _Coenobita perlatus_
 
-Blueberry Hermit Crab | __Coenobita purpureus__
+Blueberry Hermit Crab | _Coenobita purpureus_
 
-Red Sea Hermit Crab  | __Coenobita scaevola__
+Red Sea Hermit Crab  | _Coenobita scaevola_
 
 
 ### Spawning and Biomes
