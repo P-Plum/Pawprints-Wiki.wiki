@@ -8,7 +8,7 @@ Hermit crabs are crustaceans of the superfamily Paguroidea that have evolved to 
 
 ### Variants
 
-![](https://i.imgur.com/Dta7zjQ.png)
+![](https://i.imgur.com/y0NYdsi.png)
 
 Hermit Crabs have 3 different variants, with two different shell types. These include (from left to right):
 
