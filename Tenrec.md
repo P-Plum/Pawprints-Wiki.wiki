@@ -1,4 +1,4 @@
-!-IMAGE-!
+![](https://i.imgur.com/bDVGJJu.png)
 
 Tenrecs are a family of mammals within the Tenrecidae family, which are mostly nocturnal and have very poor eyesight. They are mostly solitary and the males are highly territorial. They are opportunistic feeders - eating insects, larvae, spiders, and eggs.
 
