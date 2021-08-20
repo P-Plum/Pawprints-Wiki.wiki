@@ -12,25 +12,11 @@ Hermit crabs are crustaceans of the superfamily Paguroidea that have evolved to 
 
 Hermit Crabs have 3 different variants, with two different shell types. These include (from left to right):
 
-Polka-dot Chromodorid | _Goniobranchus annulatus_
+Strawberry Hermit Crab | __Coenobita perlatus__
 
-Bullock's Hypselodoris | _Hypselodoris bullocki_
+Blueberry Hermit Crab | __Coenobita purpureus__
 
-No common name | _Hypselodoris ruthae_
-
-No common name | _Ceratosoma sinuatum_
-
-Leaf Sheep | _Costasiella kuroshimae_
-
-Crested Nembrotha | _Nembrotha cristata_
-
-Pikachu Sea Slug | _Thecacera pacifica_
-
-Sea Bunny |  _Jorunna parva_
-
-Anna's Chromodoris | _Chromodoris annae_
-
-Kune's Chromodoris | _Goniobranchus kuniei_
+Red Sea Hermit Crab  | __Coenobita scaevola__
 
 
 ### Spawning and Biomes
