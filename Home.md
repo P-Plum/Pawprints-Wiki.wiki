@@ -1,7 +1,7 @@
 Welcome to the Pawprints wiki!
 =====
 
-!-IMAGE-!
+![](https://i.imgur.com/gYqTaPl.png)
 
 **Pawprints is a mod that adds all sorts of exotic and interesting animals to your Minecraft world!**
 
