@@ -26,7 +26,7 @@ Hermit Crabs spawn on beaches. They have a 10% spawn rate and spawn in groups of
 
 ### Drops
 
-Hermit Crabs drop [Crab Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). They have 4 hit points.
+Hermit Crabs drop [Crab Claws](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob-Drops). They have 4 hit points.
 
 
 ### Behaviour
