@@ -27,3 +27,4 @@ Below is a list of all of the animals currently in the mod. It does not include 
 * [Caterpillars, Butterflies, and Moths](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies-and-Moths)
 
 ### Release 1.1 Animals
+* Coming soon...
