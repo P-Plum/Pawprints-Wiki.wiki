@@ -10,7 +10,7 @@ Below is a list of all of the animals currently in the mod. It does not include 
 * [Greater Bilby](https://github.com/P-Plum/Pawprints-Wiki/wiki/Greater-Bilby)
 
 
-### Release 1.0 Main Animals
+### Release 1.0 Animals
 
 * [Pink Fairy Armadillo](https://github.com/P-Plum/Pawprints-Wiki/wiki/Pink-Fairy-Armadillo)
 * [Quokka](https://github.com/P-Plum/Pawprints-Wiki/wiki/Quokka)
@@ -23,8 +23,7 @@ Below is a list of all of the animals currently in the mod. It does not include 
 * [Tenrecs](https://github.com/P-Plum/Pawprints-Wiki/wiki/Tenrec)
 * [Mongooses](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mongooses)
 * [Hermit Crab](https://github.com/P-Plum/Pawprints-Wiki/wiki/Hermit-crab)
-
-### Release 1.0 Secondary Animals
-
 * [Termite](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite)
 * [Caterpillars, Butterflies, and Moths](https://github.com/P-Plum/Pawprints-Wiki/wiki/Butterflies-and-Moths)
+
+### Release 1.1 Animals
