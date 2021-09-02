@@ -30,7 +30,7 @@ The Pika drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki/M
 
 ### Behaviour
 
-Pikas are diurnal, and become active during daytime. They are passive.
+They are passive.
 
 
 ### Breeding
