@@ -30,7 +30,7 @@ The Ferret-badger drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wi
 
 ### Behaviour
 
-Ferret-badgers are nocturnal, and become active during nighttime. They are passive.
+They are passive.
 
 
 ### Breeding
