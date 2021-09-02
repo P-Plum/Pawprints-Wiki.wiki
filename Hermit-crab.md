@@ -31,7 +31,7 @@ Hermit Crabs drop [Crab Claws](https://github.com/P-Plum/Pawprints-Wiki/wiki/Mob
 
 ### Behaviour
 
-They are passive.
+All Nudibranchs have no sleeping AI, and thus are always active. They are passive.
 
 
 ### Breeding
