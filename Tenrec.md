@@ -32,7 +32,7 @@ The Tenrec drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wiki
 
 ### Behaviour
 
-Tenrecs are nocturnal, and become active during nighttime. When an entity crosses a Tenrec's hitbox, it will poke the offending entity, causing repetitive, minimal damage until it moves away. They are passive.
+When an entity crosses a Tenrec's hitbox, it will poke the offending entity, causing repetitive, minimal damage until it moves away. They are passive.
 
 
 ### Breeding
