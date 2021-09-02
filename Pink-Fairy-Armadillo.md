@@ -18,7 +18,7 @@ Pink Fairy Armadillos rarely drop a single [Armadillo Plate](https://github.com/
 
 ### Behaviour
 
-Pink Fairy Armadillos are nocturnal, and become active during nighttime. They are passive.
+They are passive.
 
 
 ### Breeding
