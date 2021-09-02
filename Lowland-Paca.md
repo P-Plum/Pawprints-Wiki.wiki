@@ -18,7 +18,7 @@ The Lowland Paca drops [Paca Thighs](https://github.com/P-Plum/Pawprints-Wiki/wi
 
 ### Behaviour
 
-Lowland Pacas are nocturnal, and become active during nighttime. They are passive.
+They are passive.
 
 
 ### Breeding
