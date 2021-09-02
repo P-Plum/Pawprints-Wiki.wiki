@@ -36,7 +36,7 @@ The Mongoose drops [Small Wild Meat](https://github.com/P-Plum/Pawprints-Wiki/wi
 
 ### Behaviour
 
-Mongooses are diurnal, and become active during daytime. They can kill [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite) that are in their range of vision. They are neutral, and if harmed, attack back.
+They can kill [Termites](https://github.com/P-Plum/Pawprints-Wiki/wiki/Termite) that are in their range of vision. They are neutral, and if harmed, attack back.
 
 
 ### Breeding
