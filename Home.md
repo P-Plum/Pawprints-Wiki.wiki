@@ -9,7 +9,7 @@ From the spiny Tenrecs, to the curious Pikas, and the most dazzling Nudibranchs,
 
 This wiki details each and every plant, block, and animal to be found in the mod, with information on what they look like, where to find them, what they drop, and much more.
 
-**Pawprints current version: [Beta 0.1.2](https://www.curseforge.com/minecraft/mc-mods/pawprints/files)**
+**Pawprints current version: [Release 1.0](https://www.curseforge.com/minecraft/mc-mods/pawprints/files)**
 
 
 ***
