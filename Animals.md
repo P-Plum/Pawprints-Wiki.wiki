@@ -28,4 +28,6 @@ Below is a list of all of the animals currently in the mod. It does not include 
 
 ### Release 1.1 Animals
 * [Jumping Spiders](https://github.com/P-Plum/Pawprints-Wiki/wiki/Jumping-Spiders)
+* [Harvestmen](https://github.com/P-Plum/Pawprints-Wiki/wiki/Harvestmen)
+* [Giant Vinegaroon](https://github.com/P-Plum/Pawprints-Wiki/wiki/Giant-Vinegaroon)
 * Coming soon...
